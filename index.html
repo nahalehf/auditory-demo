@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Auditory Stimulus Examples | LCAP</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #253044;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #002D72;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #002D72;
+            font-size: 28px;
+            line-height: 1.3;
+        }
+
+        h2 {
+            color: #002D72;
+            font-size: 22px;
+        }
+
+        .affiliation {
+            color: #666;
+            font-size: 15px;
+        }
+
+        .audio-card {
+            background: #f8f9fb;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .normal {
+            border-left: 5px solid #0072BD;
+        }
+
+        .skew {
+            border-left: 5px solid #77AC30;
+        }
+
+        .normal h3 {
+            color: #0072BD;
+        }
+
+        .skew h3 {
+            color: #659b27;
+        }
+
+        audio {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .note {
+            background: #eef3f8;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+            border-top: 1px solid #ddd;
+            margin-top: 30px;
+            padding-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 20px;
+                margin: 10px auto;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>
+            Does the Auditory System Favor
+            Gaussian Representations?
+        </h1>
+
+        <p><strong>Nahaleh Fatemi</strong></p>
+
+        <p class="affiliation">
+            Laboratory for Computational Audio Perception<br>
+            Department of Electrical and Computer Engineering<br>
+            Johns Hopkins University
+        </p>
+    </header>
+
+    <h2>Auditory Stimulus Examples</h2>
+
+    <p>
+        These auditory examples illustrate stochastic tone
+        sequences generated from different statistical
+        distributions, used to investigate how the auditory
+        system learns statistical regularities.
+    </p>
+
+    <div class="note">
+        🎧 Headphones are recommended.
+        Start at a comfortable listening volume.
+    </div>
+
+    <div class="audio-card normal">
+
+        <h3>Example 1: Gaussian Distribution</h3>
+
+        <p>
+            A sequence of tones drawn from a Gaussian
+            distribution.
+        </p>
+
+        <audio controls preload="none">
+            <source src="gaussian.wav" type="audio/wav">
+            Your browser does not support audio playback.
+        </audio>
+
+    </div>
+
+    <div class="audio-card skew">
+
+        <h3>Example 2: Skew-Normal Distribution</h3>
+
+        <p>
+            A sequence of tones drawn from a skew-normal
+            distribution.
+        </p>
+
+        <audio controls preload="none">
+            <source src="skew_normal.wav" type="audio/wav">
+            Your browser does not support audio playback.
+        </audio>
+
+    </div>
+
+    <footer>
+        Laboratory for Computational Audio Perception<br>
+        Johns Hopkins University
+    </footer>
+
+</div>
+
+</body>
+</html>
